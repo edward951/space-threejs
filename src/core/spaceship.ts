@@ -4,7 +4,7 @@ import { InputController } from './input.controller';
 
 export class Spaceship {
     private readonly gltfLoader = new GLTFLoader();
-    private declare model:Object3D
+    public declare model:Object3D
     private readonly speed = 0.2
     private readonly rotationSpeed = 0.05
 
@@ -41,7 +41,11 @@ export class Spaceship {
             this.model.rotateY(-this.rotationSpeed);
         }
 
-        if (this.inputController.isPressed("Space") || this.inputController.isPressed('ArrowRight')) {
+        if (this.inputController.isPressed("KeyX") || this.inputController.isPressed('ArrowRight')) {
+            this.model.rotateX(this.rotationSpeed);
+        }
+
+        if (this.inputController.isPressed("KeyC") || this.inputController.isPressed('ArrowUp')) {
             this.model.rotateX(-this.rotationSpeed);
         }
     }

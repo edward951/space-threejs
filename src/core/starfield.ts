@@ -24,7 +24,7 @@ export class Starfield {
         geometry.setAttribute('position', new Float32BufferAttribute(positions, 3))
 
         const material = new PointsMaterial({
-            color: 0xff0000,
+            color: 0xcccccc,
             size: 1,
             transparent: true,
             opacity: 0.6,
